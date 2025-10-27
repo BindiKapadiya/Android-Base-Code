@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_nav"
+    tools:ignore="InvalidNavigation">
+
+    <action
+        android:id="@+id/navigateToLogin"
+        app:destination="@id/fragmentLogin"
+        app:enterAnim="@anim/slide_in_right"
+        app:exitAnim="@anim/slide_out_left"
+        app:popEnterAnim="@anim/slide_in_left"
+        app:popExitAnim="@anim/slide_out_right" />
+
+    <fragment
+        android:id="@+id/fragmentLogin"
+        android:name="com.sstechsystem.baseproject.ui.auth.login.LoginFragment"
+        tools:layout="@layout/fragment_login" />
+
+    <action
+        android:id="@+id/navigateToMainDashboard"
+        app:destination="@id/dashboard_nav_main"
+        app:enterAnim="@anim/slide_in_right"
+        app:exitAnim="@anim/slide_out_left"
+        app:popEnterAnim="@anim/slide_in_left"
+        app:popExitAnim="@anim/slide_out_right" />
+
+    <include app:graph="@navigation/dashboard_main_nav" />
+
+</navigation>

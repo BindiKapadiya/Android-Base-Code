@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/dashboard_nav"
+    app:startDestination="@id/fragmentHome">
+
+    <fragment
+        android:id="@+id/fragmentHome"
+        android:name="com.sstechsystem.baseproject.ui.dashboard.home.HomeFragment"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/fragmentWorkout"
+        android:name="com.sstechsystem.baseproject.ui.dashboard.home.HomeFragment"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/fragmentChat"
+        android:name="com.sstechsystem.baseproject.ui.dashboard.home.HomeFragment"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/fragmentProfile"
+        android:name="com.sstechsystem.baseproject.ui.dashboard.home.HomeFragment"
+        tools:layout="@layout/fragment_home" />
+
+
+    <fragment
+        android:id="@+id/first"
+        android:name="com.sstechsystem.baseproject.ui.dashboard.home.HomeFragment"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/second"
+        android:name="com.sstechsystem.baseproject.ui.dashboard.home.HomeFragment"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/third"
+        android:name="com.sstechsystem.baseproject.ui.dashboard.home.HomeFragment"
+        tools:layout="@layout/fragment_home" />
+
+
+</navigation>

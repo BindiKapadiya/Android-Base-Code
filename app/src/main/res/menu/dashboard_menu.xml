@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/fragmentHome"
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="Home"
+        app:showAsAction="collapseActionView" />
+
+    <item
+        android:id="@+id/fragmentWorkout"
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="Workout"
+        app:showAsAction="collapseActionView" />
+
+    <item
+        android:id="@+id/fragmentChat"
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="Chat"
+        app:showAsAction="collapseActionView" />
+
+    <item
+        android:id="@+id/fragmentProfile"
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="Profile"
+        app:showAsAction="collapseActionView" />
+
+</menu>
